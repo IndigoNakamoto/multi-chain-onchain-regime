@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-01T02:45:57+00:00",
-  "as_of": "2026-11-30",
+  "generated_at": "2026-12-02T02:46:27+00:00",
+  "as_of": "2026-12-01",
   "percentiles": "full history, at or below; joint = share of days with MVRV and supply in profit both at or below today",
   "assets": {
     "ltc": {
       "name": "Litecoin",
-      "date": "2026-11-30",
-      "price_close": 44.09,
-      "realized_price": 72.6,
+      "date": "2026-12-01",
+      "price_close": 42.74,
+      "realized_price": 72.41,
       "metrics": {
         "mvrv": {
-          "value": 0.6073,
-          "percentile": 22.95082
+          "value": 0.59025,
+          "percentile": 21.003642
         },
         "supply_in_profit_share": {
-          "value": 17.7917,
-          "percentile": 8.641975
+          "value": 11.1856,
+          "percentile": 3.581546
         },
         "sth_mvrv": {
-          "value": 0.882153,
-          "percentile": 36.935843
+          "value": 0.8572,
+          "percentile": 32.962363
         },
         "lth_mvrv": {
-          "value": 0.525256,
-          "percentile": 23.416312
+          "value": 0.509781,
+          "percentile": 21.671388
         },
         "price_to_realized": {
-          "value": 0.6073,
-          "percentile": 22.95082
+          "value": 0.59025,
+          "percentile": 21.003642
         }
       },
-      "joint_percentile": 5.464481,
+      "joint_percentile": 2.205585,
       "bottom_pct_signal": {
         "threshold": 10.0,
         "active": false
@@ -39,32 +39,32 @@
     },
     "btc": {
       "name": "Bitcoin",
-      "date": "2026-11-30",
-      "price_close": 59452.01,
-      "realized_price": 52895.87,
+      "date": "2026-12-01",
+      "price_close": 59686.81,
+      "realized_price": 52852.78,
       "metrics": {
         "mvrv": {
-          "value": 1.123944,
-          "percentile": 16.955134
+          "value": 1.129303,
+          "percentile": 17.271505
         },
         "supply_in_profit_share": {
-          "value": 44.6391,
-          "percentile": 2.537389
+          "value": 45.2085,
+          "percentile": 2.889785
         },
         "sth_mvrv": {
-          "value": 0.829982,
-          "percentile": 13.678373
+          "value": 0.834791,
+          "percentile": 14.331317
         },
         "lth_mvrv": {
-          "value": 1.233584,
-          "percentile": 17.807275
+          "value": 1.239868,
+          "percentile": 17.890383
         },
         "price_to_realized": {
-          "value": 1.123944,
-          "percentile": 17.006573
+          "value": 1.129303,
+          "percentile": 17.307044
         }
       },
-      "joint_percentile": 2.520585,
+      "joint_percentile": 2.872984,
       "bottom_pct_signal": {
         "threshold": 10.0,
         "active": false
@@ -74,24 +74,22 @@
   },
   "relative": {
     "ltc/btc": {
-      "date": "2026-11-30",
-      "relative_mvrv": 0.540329,
-      "percentile": 65.57377,
-      "median": 0.492775,
-      "sip_spread": -26.8474,
-      "sip_spread_pct": 42.015786
+      "date": "2026-12-01",
+      "relative_mvrv": 0.522667,
+      "percentile": 59.894779,
+      "median": 0.492784,
+      "sip_spread": -34.0229,
+      "sip_spread_pct": 26.244435
     }
   },
   "changes": {
     "since_previous": {
-      "as_of": "2026-11-29",
+      "as_of": "2026-11-30",
       "items": []
     },
     "since_7d": {
-      "as_of": "2026-11-23",
-      "items": [
-        "LTC/BTC relative MVRV percentile moved 49.8 -> 65.6 (+15.8)"
-      ]
+      "as_of": "2026-11-24",
+      "items": []
     }
   }
 }
