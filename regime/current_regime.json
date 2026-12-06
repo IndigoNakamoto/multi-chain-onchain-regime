@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-05T02:36:10+00:00",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-06T02:37:00+00:00",
+  "as_of": "2026-12-05",
   "percentiles": "full history, at or below; joint = share of days with MVRV and supply in profit both at or below today",
   "assets": {
     "ltc": {
       "name": "Litecoin",
-      "date": "2026-12-04",
-      "price_close": 33.9,
-      "realized_price": 71.95,
+      "date": "2026-12-05",
+      "price_close": 32.02,
+      "realized_price": 71.47,
       "metrics": {
         "mvrv": {
-          "value": 0.471161,
-          "percentile": 9.544995
+          "value": 0.44802,
+          "percentile": 8.754549
         },
         "supply_in_profit_share": {
-          "value": 6.1881,
-          "percentile": 1.476239
+          "value": 5.8937,
+          "percentile": 1.395067
         },
         "sth_mvrv": {
-          "value": 0.69567,
-          "percentile": 10.475228
+          "value": 0.668755,
+          "percentile": 8.208653
         },
         "lth_mvrv": {
-          "value": 0.404342,
-          "percentile": 11.142568
+          "value": 0.381827,
+          "percentile": 10.291144
         },
         "price_to_realized": {
-          "value": 0.471161,
-          "percentile": 9.544995
+          "value": 0.44802,
+          "percentile": 8.754549
         }
       },
-      "joint_percentile": 0.667341,
+      "joint_percentile": 0.586332,
       "bottom_pct_signal": {
         "threshold": 10.0,
         "active": true
@@ -39,32 +39,32 @@
     },
     "btc": {
       "name": "Bitcoin",
-      "date": "2026-12-04",
-      "price_close": 45462.42,
-      "realized_price": 52215.66,
+      "date": "2026-12-05",
+      "price_close": 42779.37,
+      "realized_price": 51898.75,
       "metrics": {
         "mvrv": {
-          "value": 0.870666,
-          "percentile": 7.371956
+          "value": 0.824285,
+          "percentile": 4.80188
         },
         "supply_in_profit_share": {
-          "value": 39.505898,
-          "percentile": 0.100756
+          "value": 38.8243,
+          "percentile": 0.050369
         },
         "sth_mvrv": {
-          "value": 0.662285,
-          "percentile": 2.737196
+          "value": 0.639188,
+          "percentile": 2.132304
         },
         "lth_mvrv": {
-          "value": 0.950656,
-          "percentile": 9.97416
+          "value": 0.895289,
+          "percentile": 7.664485
         },
         "price_to_realized": {
-          "value": 0.870666,
-          "percentile": 7.394307
+          "value": 0.824285,
+          "percentile": 4.816437
         }
       },
-      "joint_percentile": 0.100756,
+      "joint_percentile": 0.050369,
       "bottom_pct_signal": {
         "threshold": 10.0,
         "active": true
@@ -74,33 +74,28 @@
   },
   "relative": {
     "ltc/btc": {
-      "date": "2026-12-04",
-      "relative_mvrv": 0.54115,
-      "percentile": 65.925177,
-      "median": 0.492795,
-      "sip_spread": -33.317798,
-      "sip_spread_pct": 27.623862
+      "date": "2026-12-05",
+      "relative_mvrv": 0.543526,
+      "percentile": 66.639709,
+      "median": 0.492858,
+      "sip_spread": -32.9306,
+      "sip_spread_pct": 28.366357
     }
   },
   "changes": {
     "since_previous": {
-      "as_of": "2026-12-03",
-      "items": [
-        "LTC regime changed: undervalued -> capitulation",
-        "LTC bottom-percentile signal turned ON",
-        "BTC regime changed: undervalued -> capitulation",
-        "BTC bottom-percentile signal turned ON"
-      ]
+      "as_of": "2026-12-04",
+      "items": []
     },
     "since_7d": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-28",
       "items": [
         "LTC regime changed: undervalued -> capitulation",
         "LTC bottom-percentile signal turned ON",
-        "LTC mvrv percentile moved 24.6 -> 9.5 (-15.1)",
-        "LTC supply_in_profit_share percentile moved 12.8 -> 1.5 (-11.3)",
+        "LTC mvrv percentile moved 22.1 -> 8.8 (-13.4)",
         "BTC regime changed: undervalued -> capitulation",
-        "BTC bottom-percentile signal turned ON"
+        "BTC bottom-percentile signal turned ON",
+        "BTC mvrv percentile moved 16.9 -> 4.8 (-12.1)"
       ]
     }
   }
