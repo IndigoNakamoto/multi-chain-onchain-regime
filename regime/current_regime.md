@@ -1,19 +1,23 @@
-**On-chain regime, 2026-12-11** (generated 2026-12-12T02:41:32+00:00)
+**On-chain regime, 2026-12-12** (generated 2026-12-13T02:42:03+00:00)
 
 | Asset | Regime | Price | Realized | MVRV (pct) | Supply in profit (pct) | Joint rarity |
 |---|---|---|---|---|---|---|
-| Litecoin | undervalued | $38.62 | $71.00 | 0.544 (15.1) | 13.9% (6.1) | 3.07% |
-| Bitcoin | capitulation | $46,755.47 | $51,093.53 | 0.915 (9.6) | 42.4% (1.3) | 1.22% |
+| Litecoin | undervalued | $39.76 | $71.01 | 0.560 (17.3) | 14.6% (6.8) | 3.55% |
+| Bitcoin | undervalued | $47,493.17 | $50,985.22 | 0.932 (10.4) | 45.1% (3.0) | 2.62% |
 
-LTC/BTC relative MVRV 0.594 (pct 77.5); supply-in-profit spread -28.5 pp (pct 37.8).
+LTC/BTC relative MVRV 0.601 (pct 78.4); supply-in-profit spread -30.5 pp (pct 33.2).
 
-Bottom-10% joint signal (MVRV and supply in profit, point-in-time): Litecoin off, Bitcoin ON.
+Bottom-10% joint signal (MVRV and supply in profit, point-in-time): Litecoin off, Bitcoin off.
 
 **Changes**
-- Since previous snapshot (2026-12-10): none
-- Since 7 days ago (2026-12-04):
+- Since previous snapshot (2026-12-11):
+  - BTC regime changed: capitulation -> undervalued
+  - BTC bottom-percentile signal turned OFF
+- Since 7 days ago (2026-12-05):
   - LTC regime changed: capitulation -> undervalued
   - LTC bottom-percentile signal turned OFF
-  - LTC/BTC relative MVRV percentile moved 65.9 -> 77.5 (+11.6)
+  - BTC regime changed: capitulation -> undervalued
+  - BTC bottom-percentile signal turned OFF
+  - LTC/BTC relative MVRV percentile moved 66.6 -> 78.4 (+11.8)
 
 Percentiles are full-history (share of days at or below today). Valuation context, not a trade signal.

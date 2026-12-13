@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-12T02:41:32+00:00",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-13T02:42:03+00:00",
+  "as_of": "2026-12-12",
   "percentiles": "full history, at or below; joint = share of days with MVRV and supply in profit both at or below today",
   "assets": {
     "ltc": {
       "name": "Litecoin",
-      "date": "2026-12-11",
-      "price_close": 38.62,
-      "realized_price": 71.0,
+      "date": "2026-12-12",
+      "price_close": 39.76,
+      "realized_price": 71.01,
       "metrics": {
         "mvrv": {
-          "value": 0.543944,
-          "percentile": 15.06462
+          "value": 0.559921,
+          "percentile": 17.343024
         },
         "supply_in_profit_share": {
-          "value": 13.8735,
-          "percentile": 6.11874
+          "value": 14.6174,
+          "percentile": 6.803957
         },
         "sth_mvrv": {
-          "value": 0.823805,
-          "percentile": 28.089661
+          "value": 0.846858,
+          "percentile": 31.576822
         },
         "lth_mvrv": {
-          "value": 0.46163,
-          "percentile": 16.21567
+          "value": 0.475712,
+          "percentile": 18.352514
         },
         "price_to_realized": {
-          "value": 0.543944,
-          "percentile": 15.06462
+          "value": 0.559921,
+          "percentile": 17.343024
         }
       },
-      "joint_percentile": 3.069467,
+      "joint_percentile": 3.553402,
       "bottom_pct_signal": {
         "threshold": 10.0,
         "active": false
@@ -39,60 +39,65 @@
     },
     "btc": {
       "name": "Bitcoin",
-      "date": "2026-12-11",
-      "price_close": 46755.47,
-      "realized_price": 51093.53,
+      "date": "2026-12-12",
+      "price_close": 47493.17,
+      "realized_price": 50985.22,
       "metrics": {
         "mvrv": {
-          "value": 0.915096,
-          "percentile": 9.56055
+          "value": 0.931509,
+          "percentile": 10.447761
         },
         "supply_in_profit_share": {
-          "value": 42.4151,
-          "percentile": 1.257967
+          "value": 45.0831,
+          "percentile": 2.951534
         },
         "sth_mvrv": {
-          "value": 0.757346,
-          "percentile": 7.262664
+          "value": 0.774018,
+          "percentile": 8.25088
         },
         "lth_mvrv": {
-          "value": 0.984519,
-          "percentile": 11.304198
+          "value": 1.002715,
+          "percentile": 11.663513
         },
         "price_to_realized": {
-          "value": 0.915096,
-          "percentile": 9.589502
+          "value": 0.931509,
+          "percentile": 10.479394
         }
       },
-      "joint_percentile": 1.224421,
+      "joint_percentile": 2.616133,
       "bottom_pct_signal": {
         "threshold": 10.0,
-        "active": true
+        "active": false
       },
-      "regime": "capitulation"
+      "regime": "undervalued"
     }
   },
   "relative": {
     "ltc/btc": {
-      "date": "2026-12-11",
-      "relative_mvrv": 0.594412,
-      "percentile": 77.544426,
-      "median": 0.492984,
-      "sip_spread": -28.5416,
-      "sip_spread_pct": 37.76252
+      "date": "2026-12-12",
+      "relative_mvrv": 0.601091,
+      "percentile": 78.417121,
+      "median": 0.492988,
+      "sip_spread": -30.4657,
+      "sip_spread_pct": 33.171815
     }
   },
   "changes": {
     "since_previous": {
-      "as_of": "2026-12-10",
-      "items": []
+      "as_of": "2026-12-11",
+      "items": [
+        "BTC regime changed: capitulation -> undervalued",
+        "BTC bottom-percentile signal turned OFF"
+      ]
     },
     "since_7d": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "items": [
         "LTC regime changed: capitulation -> undervalued",
         "LTC bottom-percentile signal turned OFF",
-        "LTC/BTC relative MVRV percentile moved 65.9 -> 77.5 (+11.6)"
+        "BTC regime changed: capitulation -> undervalued",
+        "BTC bottom-percentile signal turned OFF",
+        "LTC/BTC relative MVRV percentile moved 66.6 -> 78.4 (+11.8)"
       ]
     }
   }
