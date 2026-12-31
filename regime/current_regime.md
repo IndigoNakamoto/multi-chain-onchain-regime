@@ -1,16 +1,16 @@
-**On-chain regime, 2026-12-29** (generated 2026-12-30T02:36:20+00:00)
+**On-chain regime, 2026-12-30** (generated 2026-12-31T02:36:14+00:00)
 
 | Asset | Regime | Price | Realized | MVRV (pct) | Supply in profit (pct) | Joint rarity |
 |---|---|---|---|---|---|---|
-| Litecoin | undervalued | $39.44 | $70.27 | 0.561 (17.5) | 10.9% (3.6) | 2.09% |
-| Bitcoin | undervalued | $47,924.69 | $49,339.97 | 0.971 (12.0) | 51.1% (9.3) | 7.24% |
+| Litecoin | undervalued | $39.97 | $69.95 | 0.571 (19.0) | 16.5% (8.0) | 4.55% |
+| Bitcoin | undervalued | $49,662.34 | $49,321.41 | 1.007 (13.7) | 55.1% (14.8) | 10.20% |
 
-LTC/BTC relative MVRV 0.578 (pct 74.7); supply-in-profit spread -40.2 pp (pct 14.7).
+LTC/BTC relative MVRV 0.567 (pct 72.8); supply-in-profit spread -38.7 pp (pct 17.8).
 
 Bottom-10% joint signal (MVRV and supply in profit, point-in-time): Litecoin off, Bitcoin off.
 
 **Changes**
-- Since previous snapshot (2026-12-28): none
-- Since 7 days ago (2026-12-22): none
+- Since previous snapshot (2026-12-29): none
+- Since 7 days ago (2026-12-23): none
 
 Percentiles are full-history (share of days at or below today). Valuation context, not a trade signal.
